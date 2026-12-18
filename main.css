@@ -64,7 +64,7 @@ a:active {
   color: #513229;
 }
 
-/* keyboard focus (accessibility) */
+
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
@@ -73,11 +73,7 @@ textarea:focus-visible {
   outline-offset: 3px;
 }
 
-/* =========================================================
-   LAYOUT
-   ========================================================= */
 
-/* full-width container; content is kept to 1200px with padding */
 .container {
   display: flex;
   flex-wrap: wrap;
@@ -85,7 +81,7 @@ textarea:focus-visible {
   align-content: flex-start;
 }
 
-/* every block keeps its content inside a 1200px column */
+
 header,
 nav,
 main,
